@@ -2,10 +2,8 @@
 
 ## 0.3.0 — 2026-12-24（首个公开版本）
 
-**品牌与界面**
+**界面**
 
-- 应用图标（exe / 安装包 / 任务栏 / 标题栏）统一为蓝色立方体；顶栏品牌区为内联 Tabler `cube` 图标 +「TileCropper」字标（无副标题）；启动遮罩显示立方体 + TileCropper + 副标题 + 加载提示。
-- 软件名称 TileCropper，副标题中文「等距双网格地形编辑器」/ 英文「Isometric Dual-Grid Terrain Editor」；窗口标题随界面语言同步。
 - 哑光工业暗色主题、Tabler 线性图标、五类按钮与统一字体层级；右侧检查器 / 导出 / 图例统计面板可收起；最小窗口 1024×640 下顶栏自动收为纯图标，两种语言均不溢出。
 
 **多语言**
@@ -32,10 +30,8 @@
 
 ## 0.3.0 — 2026-12-24 (first public release)
 
-**Brand and UI**
+**UI**
 
-- App icons (exe, installer, taskbar, title bar) unified as a blue cube; the top-bar brand area shows an inline Tabler `cube` icon plus the "TileCropper" wordmark (no subtitle); the boot splash shows the cube, TileCropper, the subtitle and a loading message.
-- Product name TileCropper; subtitle "等距双网格地形编辑器" (Chinese) / "Isometric Dual-Grid Terrain Editor" (English); the window title follows the interface language.
 - Matte industrial dark theme, Tabler line icons, five button variants and a consistent type scale; collapsible inspector / export / stats panel; below 1120 px the top bar collapses to icon-only buttons so both languages fit at the 1024×640 minimum window size.
 
 **Localization**
