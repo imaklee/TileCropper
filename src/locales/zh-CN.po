@@ -1,0 +1,873 @@
+# Simplified Chinese base catalog for TileCropper.
+# Message IDs are the source strings used in src/index.html and src/js/*.js.
+# Keep this file and en.po in sync; run "npm run i18n:check" after editing.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: TileCropper 0.3.0\n"
+"Language: zh-CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%d × %d px / 张 · 图集 %d × %d px"
+msgstr "%d × %d px / 张 · 图集 %d × %d px"
+
+msgid "%d 格 · %s%%"
+msgstr "%d 格 · %s%%"
+
+msgid "%d 节点 · %d 连线"
+msgstr "%d 节点 · %d 连线"
+
+msgid "%s · 上右下左 = %s（%s₂）"
+msgstr "%s · 上右下左 = %s（%s₂）"
+
+msgid "(%s, %s) · 4×4 网格"
+msgstr "(%s, %s) · 4×4 网格"
+
+msgid "128 × 64"
+msgstr "128 × 64"
+
+msgid "16 张（4×4）· %d × %d px"
+msgstr "16 张（4×4）· %d × %d px"
+
+msgid "16 掩码"
+msgstr "16 掩码"
+
+msgid "16 掩码图集输出"
+msgstr "16 掩码图集输出"
+
+msgid "256 × 128"
+msgstr "256 × 128"
+
+msgid "4 × 4 = 16 张"
+msgstr "4 × 4 = 16 张"
+
+msgid "512 × 256"
+msgstr "512 × 256"
+
+msgid "64 × 32"
+msgstr "64 × 32"
+
+msgid "<kbd>右键</kbd> / <kbd>双击</kbd> 画布空白处添加节点，或点击顶栏「添加节点」"
+msgstr "<kbd>右键</kbd> / <kbd>双击</kbd> 画布空白处添加节点，或点击顶栏「添加节点」"
+
+msgid "<kbd>空格</kbd>+拖动 / 中键 / 右键拖动平移，滚轮缩放，<kbd>F</kbd> 适应视图"
+msgstr "<kbd>空格</kbd>+拖动 / 中键 / 右键拖动平移，滚轮缩放，<kbd>F</kbd> 适应视图"
+
+msgid "PNG 图片"
+msgstr "PNG 图片"
+
+msgid "PNG 默认名"
+msgstr "PNG 默认名"
+
+msgid "TileCropper · 等距双网格地形编辑器"
+msgstr "TileCropper · 等距双网格地形编辑器"
+
+msgid "WebGL 不可用"
+msgstr "WebGL 不可用"
+
+msgid "ZIP 压缩包"
+msgstr "ZIP 压缩包"
+
+msgid "ZIP 默认名"
+msgstr "ZIP 默认名"
+
+msgid "tile_<x><y>_<掩码上右下左>.png"
+msgstr "tile_<x><y>_<掩码上右下左>.png"
+
+msgid "‹ 面板"
+msgstr "‹ 面板"
+
+msgid "不是有效的 JSON 文本"
+msgstr "不是有效的 JSON 文本"
+
+msgid "主工具栏"
+msgstr "主工具栏"
+
+msgid "交集  A ∩ B"
+msgstr "交集  A ∩ B"
+
+msgid "仅地图"
+msgstr "仅地图"
+
+msgid "从 JSON 文件载入节点图"
+msgstr "从 JSON 文件载入节点图"
+
+msgid "从引脚拖动到同色引脚连线；点击连线后按 <kbd>Del</kbd> 删除"
+msgstr "从引脚拖动到同色引脚连线；点击连线后按 <kbd>Del</kbd> 删除"
+
+msgid "位置"
+msgstr "位置"
+
+msgid "保存"
+msgstr "保存"
+
+msgid "保存中…"
+msgstr "保存中…"
+
+msgid "保存失败：%s"
+msgstr "保存失败：%s"
+
+msgid "保存节点图"
+msgstr "保存节点图"
+
+msgid "全局导出"
+msgstr "全局导出"
+
+msgid "关闭"
+msgstr "关闭"
+
+msgid "写实"
+msgstr "写实"
+
+msgid "写实过渡"
+msgstr "写实过渡"
+
+msgid "凹凸强度"
+msgstr "凹凸强度"
+
+msgid "删除"
+msgstr "删除"
+
+msgid "前景"
+msgstr "前景"
+
+msgid "加载失败：%s"
+msgstr "加载失败：%s"
+
+msgid "十字带"
+msgstr "十字带"
+
+msgid "单图 ZIP"
+msgstr "单图 ZIP"
+
+msgid "单图命名"
+msgstr "单图命名"
+
+msgid "参考图"
+msgstr "参考图"
+
+msgid "参考图（草地 + 泥土）"
+msgstr "参考图（草地 + 泥土）"
+
+msgid "反相"
+msgstr "反相"
+
+msgid "反相  ¬A"
+msgstr "反相  ¬A"
+
+msgid "变换对比"
+msgstr "变换对比"
+
+msgid "只显示可连接「%s」的节点"
+msgstr "只显示可连接「%s」的节点"
+
+msgid "可用"
+msgstr "可用"
+
+msgid "右键"
+msgstr "右键"
+
+msgid "右键或双击画布空白处，添加第一个节点"
+msgstr "右键或双击画布空白处，添加第一个节点"
+
+msgid "咬合软硬"
+msgstr "咬合软硬"
+
+msgid "噪声掩码"
+msgstr "噪声掩码"
+
+msgid "四象限裁剪线"
+msgstr "四象限裁剪线"
+
+msgid "图例统计"
+msgstr "图例统计"
+
+msgid "图层"
+msgstr "图层"
+
+msgid "图案"
+msgstr "图案"
+
+msgid "图集导出"
+msgstr "图集导出"
+
+msgid "图集尺寸"
+msgstr "图集尺寸"
+
+msgid "在底图上，把掩码为 1 的格点换成某种地形"
+msgstr "在底图上，把掩码为 1 的格点换成某种地形"
+
+msgid "在节点里点击 / 拖动格点自己画"
+msgstr "在节点里点击 / 拖动格点自己画"
+
+msgid "地图"
+msgstr "地图"
+
+msgid "地图输出"
+msgstr "地图输出"
+
+msgid "地图预览"
+msgstr "地图预览"
+
+msgid "地形"
+msgstr "地形"
+
+msgid "地形 · %s"
+msgstr "地形 · %s"
+
+msgid "地形占比"
+msgstr "地形占比"
+
+msgid "地形图例"
+msgstr "地形图例"
+
+msgid "地形组成"
+msgstr "地形组成"
+
+msgid "地形超过 8 种，多出的会被合并"
+msgstr "地形超过 8 种，多出的会被合并"
+
+msgid "地形过渡"
+msgstr "地形过渡"
+
+msgid "地表质感"
+msgstr "地表质感"
+
+msgid "坐标"
+msgstr "坐标"
+
+msgid "填充"
+msgstr "填充"
+
+msgid "填满"
+msgstr "填满"
+
+msgid "复用「16 掩码图集输出」节点的渲染与编码逻辑，导出为透明背景 PNG / ZIP"
+msgstr "复用「16 掩码图集输出」节点的渲染与编码逻辑，导出为透明背景 PNG / ZIP"
+
+msgid "孤岛"
+msgstr "孤岛"
+
+msgid "定义一种地表材质与颜色"
+msgstr "定义一种地表材质与颜色"
+
+msgid "实时预览区"
+msgstr "实时预览区"
+
+msgid "对角带"
+msgstr "对角带"
+
+msgid "导出"
+msgstr "导出"
+
+msgid "导出 16 张单图 ZIP"
+msgstr "导出 16 张单图 ZIP"
+
+msgid "导出 4×4 图集 PNG（透明背景）"
+msgstr "导出 4×4 图集 PNG（透明背景）"
+
+msgid "导出 ZIP"
+msgstr "导出 ZIP"
+
+msgid "导出图集 PNG"
+msgstr "导出图集 PNG"
+
+msgid "导出失败：%s"
+msgstr "导出失败：%s"
+
+msgid "导出当前 PNG"
+msgstr "导出当前 PNG"
+
+msgid "导出范围"
+msgstr "导出范围"
+
+msgid "就绪"
+msgstr "就绪"
+
+msgid "就绪：可导出 4×4 图集 PNG 或 16 张单图 ZIP"
+msgstr "就绪：可导出 4×4 图集 PNG 或 16 张单图 ZIP"
+
+msgid "尺寸"
+msgstr "尺寸"
+
+msgid "展开右侧面板"
+msgstr "展开右侧面板"
+
+msgid "岩石"
+msgstr "岩石"
+
+msgid "差集  A − B"
+msgstr "差集  A − B"
+
+msgid "已保存"
+msgstr "已保存"
+
+msgid "已保存节点图：%s"
+msgstr "已保存节点图：%s"
+
+msgid "已取消保存"
+msgstr "已取消保存"
+
+msgid "已取消导出"
+msgstr "已取消导出"
+
+msgid "已取消载入"
+msgstr "已取消载入"
+
+msgid "已导出 16 张单图：%d×%d px · tile_坐标_掩码(上右下左).png"
+msgstr "已导出 16 张单图：%d×%d px · tile_坐标_掩码(上右下左).png"
+
+msgid "已导出图集：%d×%d px · 透明背景"
+msgstr "已导出图集：%d×%d px · 透明背景"
+
+msgid "已载入节点图：%s"
+msgstr "已载入节点图：%s"
+
+msgid "平滑"
+msgstr "平滑"
+
+msgid "平移工具"
+msgstr "平移工具"
+
+msgid "平移画布（也可按住空格 / 中键 / 右键拖动）"
+msgstr "平移画布（也可按住空格 / 中键 / 右键拖动）"
+
+msgid "并集  A ∪ B"
+msgstr "并集  A ∪ B"
+
+msgid "并集、交集、差集、异或、反相"
+msgstr "并集、交集、差集、异或、反相"
+
+msgid "底图"
+msgstr "底图"
+
+msgid "开启"
+msgstr "开启"
+
+msgid "异或  A ⊕ B"
+msgstr "异或  A ⊕ B"
+
+msgid "当前工程"
+msgstr "当前工程"
+
+msgid "当前工程 / 载入示例"
+msgstr "当前工程 / 载入示例"
+
+msgid "当前工程 · 载入示例…"
+msgstr "当前工程 · 载入示例…"
+
+msgid "当前工程或示例"
+msgstr "当前工程或示例"
+
+msgid "当前浏览器不支持 WebGL。"
+msgstr "当前浏览器不支持 WebGL。"
+
+msgid "当前瓦片"
+msgstr "当前瓦片"
+
+msgid "当前画布缩放"
+msgstr "当前画布缩放"
+
+msgid "形状掩码"
+msgstr "形状掩码"
+
+msgid "快捷键提示"
+msgstr "快捷键提示"
+
+msgid "悬停信息"
+msgstr "悬停信息"
+
+msgid "手绘掩码"
+msgstr "手绘掩码"
+
+msgid "打开全局导出面板"
+msgstr "打开全局导出面板"
+
+msgid "把一个「地图」连到「地图输出」"
+msgstr "把一个「地图」连到「地图输出」"
+
+msgid "把地图渲染到预览窗口"
+msgstr "把地图渲染到预览窗口"
+
+msgid "把节点图保存为 JSON 文件"
+msgstr "把节点图保存为 JSON 文件"
+
+msgid "拖动引脚"
+msgstr "拖动引脚"
+
+msgid "拖动调整画布 / 右侧面板宽度"
+msgstr "拖动调整画布 / 右侧面板宽度"
+
+msgid "拖动调整预览 / 面板高度"
+msgstr "拖动调整预览 / 面板高度"
+
+msgid "按 <kbd>Del</kbd> 删除，或从输入端拖出改接"
+msgstr "按 <kbd>Del</kbd> 删除，或从输入端拖出改接"
+
+msgid "按参考图生成 16 张掩码瓦片并导出 PNG"
+msgstr "按参考图生成 16 张掩码瓦片并导出 PNG"
+
+msgid "按种子生成的随机斑块"
+msgstr "按种子生成的随机斑块"
+
+msgid "接缝润色"
+msgstr "接缝润色"
+
+msgid "掩码"
+msgstr "掩码"
+
+msgid "掩码 %d / 15"
+msgstr "掩码 %d / 15"
+
+msgid "掩码值"
+msgstr "掩码值"
+
+msgid "掩码格点"
+msgstr "掩码格点"
+
+msgid "掩码混合"
+msgstr "掩码混合"
+
+msgid "掩码瓦片"
+msgstr "掩码瓦片"
+
+msgid "掩码瓦片 %s · 上右下左 = %s（掩码 %d）"
+msgstr "掩码瓦片 %s · 上右下左 = %s（掩码 %d）"
+
+msgid "掩码瓦片 <b>%s</b> · 上右下左 = <b>%s</b>（1 = %s，0 = %s）"
+msgstr "掩码瓦片 <b>%s</b> · 上右下左 = <b>%s</b>（1 = %s，0 = %s）"
+
+msgid "掩码运算"
+msgstr "掩码运算"
+
+msgid "提示"
+msgstr "提示"
+
+msgid "搜索节点…（如：地形、掩码、图层）"
+msgstr "搜索节点…（如：地形、掩码、图层）"
+
+msgid "撤销"
+msgstr "撤销"
+
+msgid "撤销 (Ctrl+Z)"
+msgstr "撤销 (Ctrl+Z)"
+
+msgid "操作提示"
+msgstr "操作提示"
+
+msgid "收起右侧面板"
+msgstr "收起右侧面板"
+
+msgid "收起右侧面板（沉浸式蓝图编辑）"
+msgstr "收起右侧面板（沉浸式蓝图编辑）"
+
+msgid "放大画布"
+msgstr "放大画布"
+
+msgid "放大预览"
+msgstr "放大预览"
+
+msgid "整张地图铺同一种地形，作为底图"
+msgstr "整张地图铺同一种地形，作为底图"
+
+msgid "文件不存在：%s"
+msgstr "文件不存在：%s"
+
+msgid "文件与导出"
+msgstr "文件与导出"
+
+msgid "文件名"
+msgstr "文件名"
+
+msgid "无"
+msgstr "无"
+
+msgid "显示编号"
+msgstr "显示编号"
+
+msgid "暂无图集数据：请连接「16 掩码图集输出」的背景与前景地形"
+msgstr "暂无图集数据：请连接「16 掩码图集输出」的背景与前景地形"
+
+msgid "暂无导出节点：请在画布添加「16 掩码图集输出」"
+msgstr "暂无导出节点：请在画布添加「16 掩码图集输出」"
+
+msgid "暂无导出记录"
+msgstr "暂无导出记录"
+
+msgid "暂无数据"
+msgstr "暂无数据"
+
+msgid "暂无数据：%s"
+msgstr "暂无数据：%s"
+
+msgid "暂无数据：请给图集输出连上背景与前景地形"
+msgstr "暂无数据：请给图集输出连上背景与前景地形"
+
+msgid "最近导出耗时"
+msgstr "最近导出耗时"
+
+msgid "未保存"
+msgstr "未保存"
+
+msgid "未连接「%s」"
+msgstr "未连接「%s」"
+
+msgid "未连接地图输出"
+msgstr "未连接地图输出"
+
+msgid "材质"
+msgstr "材质"
+
+msgid "样式"
+msgstr "样式"
+
+msgid "格点"
+msgstr "格点"
+
+msgid "格点 (%d, %d) · 地形 %s"
+msgstr "格点 (%d, %d) · 地形 %s"
+
+msgid "格点 <b>(%d, %d)</b> · 地形 <b>%s</b>"
+msgstr "格点 <b>(%d, %d)</b> · 地形 <b>%s</b>"
+
+msgid "检查器"
+msgstr "检查器"
+
+msgid "检查器与输出面板"
+msgstr "检查器与输出面板"
+
+msgid "棋盘"
+msgstr "棋盘"
+
+msgid "槽位"
+msgstr "槽位"
+
+msgid "模式"
+msgstr "模式"
+
+msgid "模式 %s · 带宽 %s · 蜿蜒 %s · 咬合 %s · 润色 %s"
+msgstr "模式 %s · 带宽 %s · 蜿蜒 %s · 咬合 %s · 润色 %s"
+
+msgid "正在加载节点编辑器…"
+msgstr "正在加载节点编辑器…"
+
+msgid "正在导出…"
+msgstr "正在导出…"
+
+msgid "正常"
+msgstr "正常"
+
+msgid "求值"
+msgstr "求值"
+
+msgid "求值耗时"
+msgstr "求值耗时"
+
+msgid "沙地"
+msgstr "沙地"
+
+msgid "没有匹配的节点"
+msgstr "没有匹配的节点"
+
+msgid "泥土"
+msgstr "泥土"
+
+msgid "浅水"
+msgstr "浅水"
+
+msgid "海岸线"
+msgstr "海岸线"
+
+msgid "海岸线（草地 / 沙地 / 浅水）"
+msgstr "海岸线（草地 / 沙地 / 浅水）"
+
+msgid "添加节点"
+msgstr "添加节点"
+
+msgid "添加节点（也可在画布空白处右键 / 双击）"
+msgstr "添加节点（也可在画布空白处右键 / 双击）"
+
+msgid "清空"
+msgstr "清空"
+
+msgid "点击选中节点查看参数；悬停或点击预览中的掩码瓦片查看瓦片详情"
+msgstr "点击选中节点查看参数；悬停或点击预览中的掩码瓦片查看瓦片详情"
+
+msgid "状态栏"
+msgstr "状态栏"
+
+msgid "瓦片 %s"
+msgstr "瓦片 %s"
+
+msgid "瓦片尺寸"
+msgstr "瓦片尺寸"
+
+msgid "生态区"
+msgstr "生态区"
+
+msgid "生态区（6 种地形）"
+msgstr "生态区（6 种地形）"
+
+msgid "生成瓦片数"
+msgstr "生成瓦片数"
+
+msgid "生成统计"
+msgstr "生成统计"
+
+msgid "画布"
+msgstr "画布"
+
+msgid "画布坐标（世界坐标）"
+msgstr "画布坐标（世界坐标）"
+
+msgid "画布工具"
+msgstr "画布工具"
+
+msgid "画布缩放"
+msgstr "画布缩放"
+
+msgid "画布里没有「16 掩码图集输出」节点"
+msgstr "画布里没有「16 掩码图集输出」节点"
+
+msgid "画布里没有「地图输出」节点"
+msgstr "画布里没有「地图输出」节点"
+
+msgid "界面语言"
+msgstr "界面语言"
+
+msgid "着色器编译失败：%s"
+msgstr "着色器编译失败：%s"
+
+msgid "硬裁剪"
+msgstr "硬裁剪"
+
+msgid "种子"
+msgstr "种子"
+
+msgid "移动鼠标查看地图格点 / 掩码瓦片信息"
+msgstr "移动鼠标查看地图格点 / 掩码瓦片信息"
+
+msgid "空白画布"
+msgstr "空白画布"
+
+msgid "第 %d 个节点数据无效"
+msgstr "第 %d 个节点数据无效"
+
+msgid "第 %d 条连线数据无效"
+msgstr "第 %d 条连线数据无效"
+
+msgid "等距双网格地形编辑器"
+msgstr "等距双网格地形编辑器"
+
+msgid "类型"
+msgstr "类型"
+
+msgid "纹理尺度"
+msgstr "纹理尺度"
+
+msgid "纹理尺度 %s · 凹凸 %s"
+msgstr "纹理尺度 %s · 凹凸 %s"
+
+msgid "纹理尺度与凹凸强度"
+msgstr "纹理尺度与凹凸强度"
+
+msgid "终点"
+msgstr "终点"
+
+msgid "给图集输出连上「背景」和「前景」地形"
+msgstr "给图集输出连上「背景」和「前景」地形"
+
+msgid "编辑"
+msgstr "编辑"
+
+msgid "缩小画布"
+msgstr "缩小画布"
+
+msgid "缩小预览"
+msgstr "缩小预览"
+
+msgid "缺少 nodes 或 links 字段"
+msgstr "缺少 nodes 或 links 字段"
+
+msgid "背景"
+msgstr "背景"
+
+msgid "背景 / 前景两种地形，按掩码生成地图"
+msgstr "背景 / 前景两种地形，按掩码生成地图"
+
+msgid "背景透明；使用已连接的过渡与质感。"
+msgstr "背景透明；使用已连接的过渡与质感。"
+
+msgid "自动整理节点"
+msgstr "自动整理节点"
+
+msgid "自动整理节点（输入 / 处理 / 输出三列）"
+msgstr "自动整理节点（输入 / 处理 / 输出三列）"
+
+msgid "节点"
+msgstr "节点"
+
+msgid "节点 %d · 连线 %d"
+msgstr "节点 %d · 连线 %d"
+
+msgid "节点 id 重复：%s"
+msgstr "节点 id 重复：%s"
+
+msgid "节点与视图"
+msgstr "节点与视图"
+
+msgid "节点图 JSON"
+msgstr "节点图 JSON"
+
+msgid "节点图画布"
+msgstr "节点图画布"
+
+msgid "节点端口图例"
+msgstr "节点端口图例"
+
+msgid "草地"
+msgstr "草地"
+
+msgid "覆盖率"
+msgstr "覆盖率"
+
+msgid "请先给图集输出连上背景与前景地形"
+msgstr "请先给图集输出连上背景与前景地形"
+
+msgid "调整画布与右侧面板宽度"
+msgstr "调整画布与右侧面板宽度"
+
+msgid "调整预览与面板高度"
+msgstr "调整预览与面板高度"
+
+msgid "质感"
+msgstr "质感"
+
+msgid "质感参数"
+msgstr "质感参数"
+
+msgid "起点"
+msgstr "起点"
+
+msgid "载入"
+msgstr "载入"
+
+msgid "载入失败：%s"
+msgstr "载入失败：%s"
+
+msgid "载入失败：不是有效的节点图文件（%s）"
+msgstr "载入失败：不是有效的节点图文件（%s）"
+
+msgid "载入节点图"
+msgstr "载入节点图"
+
+msgid "输入"
+msgstr "输入"
+
+msgid "输出"
+msgstr "输出"
+
+msgid "边框"
+msgstr "边框"
+
+msgid "边界蜿蜒"
+msgstr "边界蜿蜒"
+
+msgid "过渡"
+msgstr "过渡"
+
+msgid "过渡参数"
+msgstr "过渡参数"
+
+msgid "过渡带宽度"
+msgstr "过渡带宽度"
+
+msgid "过渡带宽度、边界蜿蜒、高度混合……"
+msgstr "过渡带宽度、边界蜿蜒、高度混合……"
+
+msgid "运算"
+msgstr "运算"
+
+msgid "还没有「地形」节点"
+msgstr "还没有「地形」节点"
+
+msgid "连线"
+msgstr "连线"
+
+msgid "连线 #%d"
+msgstr "连线 #%d"
+
+msgid "适应视图"
+msgstr "适应视图"
+
+msgid "适应视图 (F)"
+msgstr "适应视图 (F)"
+
+msgid "适配预览"
+msgstr "适配预览"
+
+msgid "选择 / 框选"
+msgstr "选择 / 框选"
+
+msgid "选择工具"
+msgstr "选择工具"
+
+msgid "选择界面语言"
+msgstr "选择界面语言"
+
+msgid "重做"
+msgstr "重做"
+
+msgid "重做 (Ctrl+Shift+Z)"
+msgstr "重做 (Ctrl+Shift+Z)"
+
+msgid "随机种子"
+msgstr "随机种子"
+
+msgid "雪地"
+msgstr "雪地"
+
+msgid "面板"
+msgstr "面板"
+
+msgid "面板布局"
+msgstr "面板布局"
+
+msgid "项目概览"
+msgstr "项目概览"
+
+msgid "预览与输出面板"
+msgstr "预览与输出面板"
+
+msgid "预览缩放"
+msgstr "预览缩放"
+
+msgid "预览视图"
+msgstr "预览视图"
+
+msgid "预设图案：参考图、对角带、十字带……"
+msgstr "预设图案：参考图、对角带、十字带……"
+
+msgid "颜色"
+msgstr "颜色"
+
+msgid "（%s）"
+msgstr "（%s）"
+
+msgid "（0 / 背景）"
+msgstr "（0 / 背景）"
+
+msgid "（1 / 前景）"
+msgstr "（1 / 前景）"
+
+msgid "（可选）"
+msgstr "（可选）"
+
+msgid "（未连接）"
+msgstr "（未连接）"
+
+msgid "；"
+msgstr "；"

@@ -1,0 +1,28 @@
+{
+  "name": "tilecropper",
+  "version": "0.3.0",
+  "private": true,
+  "description": "TileCropper · 等距双网格地形编辑器 / Isometric Dual-Grid Terrain Editor (Tauri v2 desktop app)",
+  "type": "module",
+  "scripts": {
+    "sync-vendor": "node scripts/sync-vendor.mjs",
+    "dev": "tauri dev",
+    "dev:debug": "node scripts/dev-debug.mjs",
+    "build": "tauri build",
+    "tauri": "tauri",
+    "test": "node tests/e2e.mjs",
+    "test:parity": "node tests/parity.mjs",
+    "test:app": "node tests/real.mjs",
+    "i18n:check": "node scripts/i18n-check.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0",
+    "@tauri-apps/plugin-dialog": "^2.0.0",
+    "@tauri-apps/plugin-fs": "^2.0.0",
+    "@tauri-apps/plugin-store": "^2.5.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  },
+  "license": "MIT"
+}

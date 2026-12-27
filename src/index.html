@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TileCropper · 等距双网格地形编辑器</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles/app.css">
+</head>
+<body>
+
+<!-- Boot splash: painted as soon as the document parses; removed by main.js after the first render. -->
+<div class="boot-splash" id="bootSplash" aria-hidden="true">
+  <svg class="boot-logo" data-icon="tabler:cube" viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.008v-8.018a1.98 1.98 0 0 0 -1 -1.717l-7 -4.008a2.016 2.016 0 0 0 -2 0l-7 4.008c-.619 .355 -1 1.01 -1 1.718v8.018c0 .709 .381 1.363 1 1.717l7 4.008a2.016 2.016 0 0 0 2 0l7 -4.008c.619 -.355 1 -1.01 1 -1.718z"/><path d="M12 22v-10"/><path d="M12 12l8.73 -5.04"/><path d="M3.27 6.96l8.73 5.04"/></svg>
+  <b>TileCropper</b>
+  <span class="boot-sub" data-i18n="等距双网格地形编辑器">等距双网格地形编辑器</span>
+  <span id="bootMsg" data-i18n="正在加载节点编辑器…">正在加载节点编辑器…</span>
+</div>
+
+<!-- Icon source: Tabler Icons (MIT, https://tabler.io/icons), outline 24x24 rendered at 1.5 stroke. -->
+<header class="topbar" role="toolbar" aria-label="主工具栏">
+  <div class="tb-group tb-brand">
+    <div class="brand" aria-label="TileCropper">
+      <svg class="logo" data-icon="tabler:cube" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.008v-8.018a1.98 1.98 0 0 0 -1 -1.717l-7 -4.008a2.016 2.016 0 0 0 -2 0l-7 4.008c-.619 .355 -1 1.01 -1 1.718v8.018c0 .709 .381 1.363 1 1.717l7 4.008a2.016 2.016 0 0 0 2 0l7 -4.008c.619 -.355 1 -1.01 1 -1.718z"/><path d="M12 22v-10"/><path d="M12 12l8.73 -5.04"/><path d="M3.27 6.96l8.73 5.04"/></svg>
+      <b>TileCropper</b>
+    </div>
+    <select class="projsel" id="selSample" title="当前工程 / 载入示例" aria-label="当前工程或示例">
+      <option value="" data-i18n="当前工程 · 载入示例…">当前工程 · 载入示例…</option>
+      <option value="ref" data-i18n="参考图（草地 + 泥土）">参考图（草地 + 泥土）</option>
+      <option value="coast" data-i18n="海岸线（草地 / 沙地 / 浅水）">海岸线（草地 / 沙地 / 浅水）</option>
+      <option value="biome" data-i18n="生态区（6 种地形）">生态区（6 种地形）</option>
+      <option value="blank" data-i18n="空白画布">空白画布</option>
+    </select>
+  </div>
+
+  <span class="sep" role="separator" aria-hidden="true"></span>
+
+  <div class="tb-group" role="group" aria-label="编辑">
+    <button class="btn-icon" id="btnUndo" title="撤销 (Ctrl+Z)" aria-label="撤销">
+      <svg data-icon="tabler:arrow-back-up" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14l-4 -4l4 -4"/><path d="M5 10h11a4 4 0 1 1 0 8h-1"/></svg>
+    </button>
+    <button class="btn-icon" id="btnRedo" title="重做 (Ctrl+Shift+Z)" aria-label="重做">
+      <svg data-icon="tabler:arrow-forward-up" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14l4 -4l-4 -4"/><path d="M19 10h-11a4 4 0 1 0 0 8h1"/></svg>
+    </button>
+  </div>
+
+  <span class="sep" role="separator" aria-hidden="true"></span>
+
+  <div class="tb-group" role="group" aria-label="节点与视图">
+    <button class="btn-primary" id="btnAdd" title="添加节点（也可在画布空白处右键 / 双击）" aria-label="添加节点" aria-haspopup="dialog">
+      <svg data-icon="tabler:plus" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5l0 14"/><path d="M5 12l14 0"/></svg><span data-i18n="添加节点">添加节点</span>
+      <svg class="caret" data-icon="tabler:chevron-down" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6l6 -6"/></svg>
+    </button>
+    <button class="btn-secondary" id="btnFit" title="适应视图 (F)" aria-label="适应视图">
+      <svg data-icon="tabler:maximize" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8v-2a2 2 0 0 1 2 -2h2"/><path d="M4 16v2a2 2 0 0 0 2 2h2"/><path d="M16 4h2a2 2 0 0 1 2 2v2"/><path d="M16 20h2a2 2 0 0 0 2 -2v-2"/></svg><span data-i18n="适应视图">适应视图</span>
+    </button>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="tb-group" role="group" aria-label="文件与导出">
+    <button class="btn-secondary" id="btnSave" title="把节点图保存为 JSON 文件" aria-label="保存节点图">
+      <svg data-icon="tabler:device-floppy" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h10l4 4v10a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2"/><path d="M12 14m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/><path d="M14 4l0 4l-6 0l0 -4"/></svg><span data-i18n="保存">保存</span>
+    </button>
+    <button class="btn-secondary" id="btnLoad" title="从 JSON 文件载入节点图" aria-label="载入节点图">
+      <svg data-icon="tabler:folder-open" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19l2.757 -7.351a1 1 0 0 1 .936 -.649h12.307a1 1 0 0 1 .986 1.164l-.996 5.211a2 2 0 0 1 -1.964 1.625h-14.026a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v2"/></svg><span data-i18n="载入">载入</span>
+    </button>
+    <button class="btn-secondary" id="btnExport" title="打开全局导出面板" aria-label="导出">
+      <svg data-icon="tabler:download" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2"/><path d="M7 11l5 5l5 -5"/><path d="M12 4l0 12"/></svg><span data-i18n="导出">导出</span>
+    </button>
+  </div>
+
+  <span class="sep" role="separator" aria-hidden="true"></span>
+
+  <!-- Interface language selector: both catalogs are bundled as .po files under src/locales. -->
+  <div class="tb-group tb-lang" role="group" aria-label="界面语言">
+    <div class="lang-wrap">
+      <button class="btn-ghost lang-btn" id="btnLang" title="界面语言" aria-label="界面语言" aria-haspopup="listbox" aria-expanded="false" aria-controls="langMenu">
+        <svg data-icon="tabler:language" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h7"/><path d="M9 3v2c0 4.418 -2.239 8 -5 8"/><path d="M5 9c0 2.144 2.952 3.908 6.7 4"/><path d="M12 20l4 -9l4 9"/><path d="M19.1 18h-6.2"/></svg>
+        <span id="langCur">简体中文</span>
+        <svg class="caret" data-icon="tabler:chevron-down" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6l6 -6"/></svg>
+      </button>
+      <div class="lang-menu" id="langMenu" role="listbox" aria-label="选择界面语言" hidden>
+        <button class="lang-item on" role="option" data-lang="zh-CN" aria-selected="true">
+          <svg class="check" data-icon="tabler:check" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span>简体中文</span>
+        </button>
+        <button class="lang-item" role="option" data-lang="en" aria-selected="false">
+          <svg class="check" data-icon="tabler:check" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg><span>English</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <span class="sep" role="separator" aria-hidden="true"></span>
+
+  <div class="tb-group" role="group" aria-label="面板布局">
+    <button class="btn-icon" id="btnCollapse" title="收起右侧面板（沉浸式蓝图编辑）" aria-label="收起右侧面板" aria-expanded="true">
+      <svg data-icon="tabler:layout-sidebar-right-collapse" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z"/><path d="M15 4v16"/><path d="M9 10l2 2l-2 2"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="workspace" id="workspace">
+
+  <!-- Graph canvas (left) -->
+  <section class="graph" id="graph" tabindex="0" aria-label="节点图画布">
+    <div class="world" id="world">
+      <svg id="wireHits" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+      <div id="nodes"></div>
+      <svg id="wires" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+    </div>
+    <div class="marq" id="marq"></div>
+    <div class="empty-tip" id="emptyTip" data-i18n="右键或双击画布空白处，添加第一个节点">右键或双击画布空白处，添加第一个节点</div>
+
+    <div class="cv-tools" id="cvTools" role="toolbar" aria-label="画布工具">
+      <button class="cv-tool on" id="toolSelect" title="选择 / 框选" aria-label="选择工具" aria-pressed="true">
+        <svg data-icon="tabler:pointer" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.904 17.563a1.2 1.2 0 0 0 2.228 .308l2.09 -3.093l4.907 4.907a1.067 1.067 0 0 0 1.509 0l1.047 -1.047a1.067 1.067 0 0 0 0 -1.509l-4.907 -4.907l3.113 -2.09a1.2 1.2 0 0 0 -.309 -2.228l-13.582 -3.904l3.904 13.563z"/></svg>
+      </button>
+      <button class="cv-tool" id="toolPan" title="平移画布（也可按住空格 / 中键 / 右键拖动）" aria-label="平移工具" aria-pressed="false">
+        <svg data-icon="tabler:hand-grab" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11v-3.5a1.5 1.5 0 0 1 3 0v2.5"/><path d="M11 9.5v-3a1.5 1.5 0 0 1 3 0v3.5"/><path d="M14 7.5a1.5 1.5 0 0 1 3 0v2.5"/><path d="M17 9.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1 -6 6h-2h.208a6 6 0 0 1 -5.012 -2.7l-.196 -.3c-.312 -.479 -1.407 -2.388 -3.286 -5.728a1.5 1.5 0 0 1 .536 -2.022a1.867 1.867 0 0 1 2.28 .28l1.47 1.47"/></svg>
+      </button>
+      <span class="cv-sep" aria-hidden="true"></span>
+      <button class="cv-tool" id="toolArrange" title="自动整理节点（输入 / 处理 / 输出三列）" aria-label="自动整理节点">
+        <svg data-icon="tabler:layout-grid" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/><path d="M14 4m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/><path d="M4 14m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/><path d="M14 14m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/></svg>
+      </button>
+      <span class="cv-sep" aria-hidden="true"></span>
+      <button class="cv-tool" id="toolZoomOut" title="缩小画布" aria-label="缩小画布">
+        <svg data-icon="tabler:zoom-out" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/><path d="M7 10l6 0"/><path d="M21 21l-6 -6"/></svg>
+      </button>
+      <button class="cv-tool" id="toolZoomIn" title="放大画布" aria-label="放大画布">
+        <svg data-icon="tabler:zoom-in" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/><path d="M7 10l6 0"/><path d="M10 7l0 6"/><path d="M21 21l-6 -6"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <div class="splitter" id="splitter" role="separator" aria-orientation="vertical" aria-label="调整画布与右侧面板宽度" title="拖动调整画布 / 右侧面板宽度"></div>
+
+  <!-- Right column: preview (top) and inspector / export / stats (bottom) -->
+  <aside class="preview" id="preview" aria-label="预览与输出面板">
+
+    <section class="pv-top" id="pvTop" aria-label="实时预览区">
+      <div class="pv-head">
+        <div class="seg" id="modeTabs" role="tablist" aria-label="预览视图">
+          <button role="tab" data-mode="0" aria-selected="true" data-i18n="变换对比">变换对比</button>
+          <button role="tab" data-mode="1" aria-selected="false" data-i18n="16 掩码">16 掩码</button>
+          <button role="tab" data-mode="2" aria-selected="false" data-i18n="仅地图">仅地图</button>
+        </div>
+        <div class="spacer"></div>
+        <div class="pv-zoom" role="group" aria-label="预览缩放">
+          <button class="btn-icon sm" id="btnPvOut" title="缩小预览" aria-label="缩小预览">
+            <svg data-icon="tabler:minus" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/></svg>
+          </button>
+          <button class="btn-icon sm" id="btnPvFit" title="适配预览" aria-label="适配预览">
+            <svg data-icon="tabler:maximize" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8v-2a2 2 0 0 1 2 -2h2"/><path d="M4 16v2a2 2 0 0 0 2 2h2"/><path d="M16 4h2a2 2 0 0 1 2 2v2"/><path d="M16 20h2a2 2 0 0 0 2 -2v-2"/></svg>
+          </button>
+          <button class="btn-icon sm" id="btnPvIn" title="放大预览" aria-label="放大预览">
+            <svg data-icon="tabler:plus" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5l0 14"/><path d="M5 12l14 0"/></svg>
+          </button>
+          <span class="pv-zoom-txt mono" id="pvZoomTxt">100%</span>
+        </div>
+      </div>
+      <div class="canvas-box" id="box">
+        <canvas id="gl"></canvas>
+        <svg class="atl-grid" id="atlGrid" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+        <svg class="tile-hl" id="tileHl" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+        <div class="pv-hint" id="hintL"></div>
+        <div class="pv-hint" id="hintR"></div>
+      </div>
+      <div class="pv-statusline" role="status" aria-live="off"><span id="status" data-i18n="移动鼠标查看地图格点 / 掩码瓦片信息">移动鼠标查看地图格点 / 掩码瓦片信息</span></div>
+    </section>
+
+    <div class="splitter-v" id="splitterV" role="separator" aria-orientation="horizontal" aria-label="调整预览与面板高度" title="拖动调整预览 / 面板高度"></div>
+
+    <section class="pv-bottom" id="pvBottom" aria-label="检查器与输出面板">
+      <div class="ptabs" id="inspectorTabs" role="tablist" aria-label="面板">
+        <button role="tab" data-tab="inspector" id="tabInspector" aria-selected="true" aria-controls="panelInspector" data-i18n="检查器">检查器</button>
+        <button role="tab" data-tab="export" id="tabExport" aria-selected="false" aria-controls="panelExport" tabindex="-1" data-i18n="导出">导出</button>
+        <button role="tab" data-tab="stats" id="tabStats" aria-selected="false" aria-controls="panelStats" tabindex="-1" data-i18n="图例统计">图例统计</button>
+      </div>
+      <div class="ppanels">
+        <div class="ppanel" id="panelInspector" role="tabpanel" aria-labelledby="tabInspector"></div>
+        <div class="ppanel" id="panelExport" role="tabpanel" aria-labelledby="tabExport" hidden></div>
+        <div class="ppanel" id="panelStats" role="tabpanel" aria-labelledby="tabStats" hidden></div>
+      </div>
+    </section>
+  </aside>
+
+  <button class="pv-expand btn-ghost" id="btnExpand" title="展开右侧面板" aria-label="展开右侧面板" aria-expanded="false" data-i18n="‹ 面板">‹ 面板</button>
+</div>
+
+<!-- Status bar -->
+<footer class="statusbar" id="statusbar" role="status" aria-label="状态栏">
+  <div class="sb-left">
+    <div class="zoomctl" role="group" aria-label="画布缩放">
+      <button id="btnZoomOut" title="缩小画布" aria-label="缩小画布">
+        <svg data-icon="tabler:zoom-out" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/><path d="M7 10l6 0"/><path d="M21 21l-6 -6"/></svg>
+      </button>
+      <span class="zoomval mono" id="zoomTxt" title="当前画布缩放">100%</span>
+      <button id="btnZoomIn" title="放大画布" aria-label="放大画布">
+        <svg data-icon="tabler:zoom-in" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/><path d="M7 10l6 0"/><path d="M10 7l0 6"/><path d="M21 21l-6 -6"/></svg>
+      </button>
+    </div>
+    <span class="sb-item sb-coords" title="画布坐标（世界坐标）"><span data-i18n="画布">画布</span> <span class="mono" id="sbCoords">—</span></span>
+    <span class="sb-item sb-hover" id="sbHover" title="悬停信息" data-i18n="就绪">就绪</span>
+  </div>
+  <div class="sb-right">
+    <span class="sb-item" id="sbNodes">节点 0 · 连线 0</span>
+    <span class="sb-item sb-save" id="sbSave" data-state="saved">已保存</span>
+    <span class="sb-keys" aria-label="快捷键提示"><kbd data-i18n="右键">右键</kbd> <span data-i18n="添加节点">添加节点</span> / <kbd data-i18n="拖动引脚">拖动引脚</kbd> <span data-i18n="连线">连线</span> / <kbd>Del</kbd> <span data-i18n="删除">删除</span></span>
+  </div>
+</footer>
+
+<div class="menu" id="menu" role="dialog" aria-label="添加节点">
+  <div class="mh"><input id="menuSearch" type="text" placeholder="搜索节点…（如：地形、掩码、图层）" autocomplete="off"></div>
+  <div class="mt" id="menuTitle"></div>
+  <div class="ml" id="menuList"></div>
+</div>
+
+<div class="notice" id="notice" role="status" aria-live="polite"></div>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

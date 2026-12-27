@@ -1,0 +1,9 @@
+{
+  "syncedAt": "2026-12-17T13:16:23.920Z",
+  "packages": {
+    "@tauri-apps/api": "2.13.0",
+    "@tauri-apps/plugin-dialog": "2.9.0",
+    "@tauri-apps/plugin-fs": "2.8.0",
+    "@tauri-apps/plugin-store": "2.5.1"
+  }
+}

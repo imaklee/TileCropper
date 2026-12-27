@@ -1,0 +1,873 @@
+# English catalog for TileCropper.
+# Message IDs are the Simplified Chinese source strings; see zh-CN.po for the base catalog.
+# Keep this file and zh-CN.po in sync; run "npm run i18n:check" after editing.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: TileCropper 0.3.0\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d × %d px / 张 · 图集 %d × %d px"
+msgstr "%d × %d px / tile · atlas %d × %d px"
+
+msgid "%d 格 · %s%%"
+msgstr "%d cells · %s%%"
+
+msgid "%d 节点 · %d 连线"
+msgstr "%d nodes · %d links"
+
+msgid "%s · 上右下左 = %s（%s₂）"
+msgstr "%s · T,R,B,L = %s (%s₂)"
+
+msgid "(%s, %s) · 4×4 网格"
+msgstr "(%s, %s) · 4×4 grid"
+
+msgid "128 × 64"
+msgstr "128 × 64"
+
+msgid "16 张（4×4）· %d × %d px"
+msgstr "16 tiles (4×4) · %d × %d px"
+
+msgid "16 掩码"
+msgstr "16 Masks"
+
+msgid "16 掩码图集输出"
+msgstr "16-Mask Atlas Output"
+
+msgid "256 × 128"
+msgstr "256 × 128"
+
+msgid "4 × 4 = 16 张"
+msgstr "4 × 4 = 16 tiles"
+
+msgid "512 × 256"
+msgstr "512 × 256"
+
+msgid "64 × 32"
+msgstr "64 × 32"
+
+msgid "<kbd>右键</kbd> / <kbd>双击</kbd> 画布空白处添加节点，或点击顶栏「添加节点」"
+msgstr "<kbd>Right-click</kbd> / <kbd>double-click</kbd> empty canvas to add a node, or click \"Add Node\" in the top bar"
+
+msgid "<kbd>空格</kbd>+拖动 / 中键 / 右键拖动平移，滚轮缩放，<kbd>F</kbd> 适应视图"
+msgstr "<kbd>Space</kbd>+drag / middle-button / right-button drag to pan, wheel to zoom, <kbd>F</kbd> to fit view"
+
+msgid "PNG 图片"
+msgstr "PNG Image"
+
+msgid "PNG 默认名"
+msgstr "Default PNG name"
+
+msgid "TileCropper · 等距双网格地形编辑器"
+msgstr "TileCropper · Isometric Dual-Grid Terrain Editor"
+
+msgid "WebGL 不可用"
+msgstr "WebGL unavailable"
+
+msgid "ZIP 压缩包"
+msgstr "ZIP Archive"
+
+msgid "ZIP 默认名"
+msgstr "Default ZIP name"
+
+msgid "tile_<x><y>_<掩码上右下左>.png"
+msgstr "tile_<x><y>_<mask top,right,bottom,left>.png"
+
+msgid "‹ 面板"
+msgstr "‹ Panel"
+
+msgid "不是有效的 JSON 文本"
+msgstr "Not valid JSON text"
+
+msgid "主工具栏"
+msgstr "Main toolbar"
+
+msgid "交集  A ∩ B"
+msgstr "Intersect  A ∩ B"
+
+msgid "仅地图"
+msgstr "Map Only"
+
+msgid "从 JSON 文件载入节点图"
+msgstr "Load a graph from a JSON file"
+
+msgid "从引脚拖动到同色引脚连线；点击连线后按 <kbd>Del</kbd> 删除"
+msgstr "Drag from a pin to a pin of the same color to connect; select a wire and press <kbd>Del</kbd> to delete"
+
+msgid "位置"
+msgstr "Position"
+
+msgid "保存"
+msgstr "Save"
+
+msgid "保存中…"
+msgstr "Saving…"
+
+msgid "保存失败：%s"
+msgstr "Save failed: %s"
+
+msgid "保存节点图"
+msgstr "Save graph"
+
+msgid "全局导出"
+msgstr "Global Export"
+
+msgid "关闭"
+msgstr "Off"
+
+msgid "写实"
+msgstr "Realistic"
+
+msgid "写实过渡"
+msgstr "Realistic transition"
+
+msgid "凹凸强度"
+msgstr "Bump strength"
+
+msgid "删除"
+msgstr "Delete"
+
+msgid "前景"
+msgstr "Foreground"
+
+msgid "加载失败：%s"
+msgstr "Load failed: %s"
+
+msgid "十字带"
+msgstr "Cross band"
+
+msgid "单图 ZIP"
+msgstr "Tile ZIP"
+
+msgid "单图命名"
+msgstr "Tile naming"
+
+msgid "参考图"
+msgstr "Reference"
+
+msgid "参考图（草地 + 泥土）"
+msgstr "Reference (grass + dirt)"
+
+msgid "反相"
+msgstr "Invert"
+
+msgid "反相  ¬A"
+msgstr "Invert  ¬A"
+
+msgid "变换对比"
+msgstr "Compare"
+
+msgid "只显示可连接「%s」的节点"
+msgstr "Showing only nodes that can connect to \"%s\""
+
+msgid "可用"
+msgstr "Available"
+
+msgid "右键"
+msgstr "Right-click"
+
+msgid "右键或双击画布空白处，添加第一个节点"
+msgstr "Right-click or double-click the empty canvas to add your first node"
+
+msgid "咬合软硬"
+msgstr "Interlock softness"
+
+msgid "噪声掩码"
+msgstr "Noise Mask"
+
+msgid "四象限裁剪线"
+msgstr "Quadrant crop lines"
+
+msgid "图例统计"
+msgstr "Stats"
+
+msgid "图层"
+msgstr "Layer"
+
+msgid "图案"
+msgstr "Pattern"
+
+msgid "图集导出"
+msgstr "Atlas export"
+
+msgid "图集尺寸"
+msgstr "Atlas size"
+
+msgid "在底图上，把掩码为 1 的格点换成某种地形"
+msgstr "Overlays a terrain onto base cells where the mask is 1"
+
+msgid "在节点里点击 / 拖动格点自己画"
+msgstr "Click or drag cells in the node to paint by hand"
+
+msgid "地图"
+msgstr "Map"
+
+msgid "地图输出"
+msgstr "Map Output"
+
+msgid "地图预览"
+msgstr "Map preview"
+
+msgid "地形"
+msgstr "Terrain"
+
+msgid "地形 · %s"
+msgstr "Terrain · %s"
+
+msgid "地形占比"
+msgstr "Terrain share"
+
+msgid "地形图例"
+msgstr "Terrain legend"
+
+msgid "地形组成"
+msgstr "Terrain mix"
+
+msgid "地形超过 8 种，多出的会被合并"
+msgstr "More than 8 terrains; extras are merged"
+
+msgid "地形过渡"
+msgstr "Terrain Transition"
+
+msgid "地表质感"
+msgstr "Surface Texture"
+
+msgid "坐标"
+msgstr "Coordinates"
+
+msgid "填充"
+msgstr "Fill"
+
+msgid "填满"
+msgstr "Fill all"
+
+msgid "复用「16 掩码图集输出」节点的渲染与编码逻辑，导出为透明背景 PNG / ZIP"
+msgstr "Reuses the 16-Mask Atlas Output renderer and encoder to export transparent PNG / ZIP files"
+
+msgid "孤岛"
+msgstr "Island"
+
+msgid "定义一种地表材质与颜色"
+msgstr "Defines a terrain material and its color"
+
+msgid "实时预览区"
+msgstr "Live preview"
+
+msgid "对角带"
+msgstr "Diagonal band"
+
+msgid "导出"
+msgstr "Export"
+
+msgid "导出 16 张单图 ZIP"
+msgstr "Export 16 single tiles as ZIP"
+
+msgid "导出 4×4 图集 PNG（透明背景）"
+msgstr "Export 4×4 atlas PNG (transparent background)"
+
+msgid "导出 ZIP"
+msgstr "Export ZIP"
+
+msgid "导出图集 PNG"
+msgstr "Export atlas PNG"
+
+msgid "导出失败：%s"
+msgstr "Export failed: %s"
+
+msgid "导出当前 PNG"
+msgstr "Export PNG"
+
+msgid "导出范围"
+msgstr "Export range"
+
+msgid "就绪"
+msgstr "Ready"
+
+msgid "就绪：可导出 4×4 图集 PNG 或 16 张单图 ZIP"
+msgstr "Ready: export a 4×4 atlas PNG or a 16-tile ZIP"
+
+msgid "尺寸"
+msgstr "Size"
+
+msgid "展开右侧面板"
+msgstr "Expand right panel"
+
+msgid "岩石"
+msgstr "Rock"
+
+msgid "差集  A − B"
+msgstr "Difference  A − B"
+
+msgid "已保存"
+msgstr "Saved"
+
+msgid "已保存节点图：%s"
+msgstr "Graph saved: %s"
+
+msgid "已取消保存"
+msgstr "Save cancelled"
+
+msgid "已取消导出"
+msgstr "Export cancelled"
+
+msgid "已取消载入"
+msgstr "Load cancelled"
+
+msgid "已导出 16 张单图：%d×%d px · tile_坐标_掩码(上右下左).png"
+msgstr "Exported 16 single tiles: %d×%d px · tile_x_y_mask(top,right,bottom,left).png"
+
+msgid "已导出图集：%d×%d px · 透明背景"
+msgstr "Atlas exported: %d×%d px · transparent background"
+
+msgid "已载入节点图：%s"
+msgstr "Graph loaded: %s"
+
+msgid "平滑"
+msgstr "Smoothness"
+
+msgid "平移工具"
+msgstr "Pan tool"
+
+msgid "平移画布（也可按住空格 / 中键 / 右键拖动）"
+msgstr "Pan the canvas (or hold Space / middle button / right button and drag)"
+
+msgid "并集  A ∪ B"
+msgstr "Union  A ∪ B"
+
+msgid "并集、交集、差集、异或、反相"
+msgstr "Union, intersection, difference, XOR, invert"
+
+msgid "底图"
+msgstr "Base map"
+
+msgid "开启"
+msgstr "On"
+
+msgid "异或  A ⊕ B"
+msgstr "XOR  A ⊕ B"
+
+msgid "当前工程"
+msgstr "Current project"
+
+msgid "当前工程 / 载入示例"
+msgstr "Current project / load sample"
+
+msgid "当前工程 · 载入示例…"
+msgstr "Current project · Load sample…"
+
+msgid "当前工程或示例"
+msgstr "Current project or sample"
+
+msgid "当前浏览器不支持 WebGL。"
+msgstr "This browser does not support WebGL."
+
+msgid "当前瓦片"
+msgstr "Current tile"
+
+msgid "当前画布缩放"
+msgstr "Current canvas zoom"
+
+msgid "形状掩码"
+msgstr "Shape Mask"
+
+msgid "快捷键提示"
+msgstr "Keyboard shortcuts"
+
+msgid "悬停信息"
+msgstr "Hover info"
+
+msgid "手绘掩码"
+msgstr "Paint Mask"
+
+msgid "打开全局导出面板"
+msgstr "Open the global export panel"
+
+msgid "把一个「地图」连到「地图输出」"
+msgstr "Connect a Map to Map Output"
+
+msgid "把地图渲染到预览窗口"
+msgstr "Renders the map into the preview panel"
+
+msgid "把节点图保存为 JSON 文件"
+msgstr "Save the graph as a JSON file"
+
+msgid "拖动引脚"
+msgstr "Drag pin"
+
+msgid "拖动调整画布 / 右侧面板宽度"
+msgstr "Drag to resize canvas / right panel width"
+
+msgid "拖动调整预览 / 面板高度"
+msgstr "Drag to resize preview / panel height"
+
+msgid "按 <kbd>Del</kbd> 删除，或从输入端拖出改接"
+msgstr "Press <kbd>Del</kbd> to delete, or drag from an input to rewire"
+
+msgid "按参考图生成 16 张掩码瓦片并导出 PNG"
+msgstr "Generates 16 mask tiles from the reference grid and exports PNG"
+
+msgid "按种子生成的随机斑块"
+msgstr "Seeded random patches"
+
+msgid "接缝润色"
+msgstr "Seam polish"
+
+msgid "掩码"
+msgstr "Mask"
+
+msgid "掩码 %d / 15"
+msgstr "Mask %d / 15"
+
+msgid "掩码值"
+msgstr "Mask value"
+
+msgid "掩码格点"
+msgstr "Mask cells"
+
+msgid "掩码混合"
+msgstr "Mask Blend"
+
+msgid "掩码瓦片"
+msgstr "Mask tile"
+
+msgid "掩码瓦片 %s · 上右下左 = %s（掩码 %d）"
+msgstr "Mask tile %s · T,R,B,L = %s (mask %d)"
+
+msgid "掩码瓦片 <b>%s</b> · 上右下左 = <b>%s</b>（1 = %s，0 = %s）"
+msgstr "Mask tile <b>%s</b> · T,R,B,L = <b>%s</b> (1 = %s, 0 = %s)"
+
+msgid "掩码运算"
+msgstr "Mask Op"
+
+msgid "提示"
+msgstr "Hint"
+
+msgid "搜索节点…（如：地形、掩码、图层）"
+msgstr "Search nodes… (e.g. terrain, mask, layer)"
+
+msgid "撤销"
+msgstr "Undo"
+
+msgid "撤销 (Ctrl+Z)"
+msgstr "Undo (Ctrl+Z)"
+
+msgid "操作提示"
+msgstr "Tips"
+
+msgid "收起右侧面板"
+msgstr "Collapse right panel"
+
+msgid "收起右侧面板（沉浸式蓝图编辑）"
+msgstr "Collapse right panel (immersive blueprint editing)"
+
+msgid "放大画布"
+msgstr "Zoom in canvas"
+
+msgid "放大预览"
+msgstr "Zoom in preview"
+
+msgid "整张地图铺同一种地形，作为底图"
+msgstr "Fills the whole map with a single terrain as the base"
+
+msgid "文件不存在：%s"
+msgstr "File not found: %s"
+
+msgid "文件与导出"
+msgstr "File and export"
+
+msgid "文件名"
+msgstr "File name"
+
+msgid "无"
+msgstr "None"
+
+msgid "显示编号"
+msgstr "Show index"
+
+msgid "暂无图集数据：请连接「16 掩码图集输出」的背景与前景地形"
+msgstr "No atlas data: connect Background and Foreground terrains to 16-Mask Atlas Output"
+
+msgid "暂无导出节点：请在画布添加「16 掩码图集输出」"
+msgstr "No export node: add a 16-Mask Atlas Output node to the canvas"
+
+msgid "暂无导出记录"
+msgstr "No exports yet"
+
+msgid "暂无数据"
+msgstr "No data"
+
+msgid "暂无数据：%s"
+msgstr "No data: %s"
+
+msgid "暂无数据：请给图集输出连上背景与前景地形"
+msgstr "No data: connect Background and Foreground terrains to the atlas output"
+
+msgid "最近导出耗时"
+msgstr "Last export time"
+
+msgid "未保存"
+msgstr "Unsaved"
+
+msgid "未连接「%s」"
+msgstr "\"%s\" not connected"
+
+msgid "未连接地图输出"
+msgstr "Map Output not connected"
+
+msgid "材质"
+msgstr "Material"
+
+msgid "样式"
+msgstr "Style"
+
+msgid "格点"
+msgstr "cells"
+
+msgid "格点 (%d, %d) · 地形 %s"
+msgstr "Cell (%d, %d) · Terrain %s"
+
+msgid "格点 <b>(%d, %d)</b> · 地形 <b>%s</b>"
+msgstr "Cell <b>(%d, %d)</b> · Terrain <b>%s</b>"
+
+msgid "检查器"
+msgstr "Inspector"
+
+msgid "检查器与输出面板"
+msgstr "Inspector and output panel"
+
+msgid "棋盘"
+msgstr "Checkerboard"
+
+msgid "槽位"
+msgstr "slots"
+
+msgid "模式"
+msgstr "Mode"
+
+msgid "模式 %s · 带宽 %s · 蜿蜒 %s · 咬合 %s · 润色 %s"
+msgstr "Mode %s · Width %s · Wobble %s · Interlock %s · Polish %s"
+
+msgid "正在加载节点编辑器…"
+msgstr "Loading node editor…"
+
+msgid "正在导出…"
+msgstr "Exporting…"
+
+msgid "正常"
+msgstr "OK"
+
+msgid "求值"
+msgstr "Evaluation"
+
+msgid "求值耗时"
+msgstr "Evaluation time"
+
+msgid "沙地"
+msgstr "Sand"
+
+msgid "没有匹配的节点"
+msgstr "No matching nodes"
+
+msgid "泥土"
+msgstr "Dirt"
+
+msgid "浅水"
+msgstr "Shallow water"
+
+msgid "海岸线"
+msgstr "Coastline"
+
+msgid "海岸线（草地 / 沙地 / 浅水）"
+msgstr "Coastline (grass / sand / shallow water)"
+
+msgid "添加节点"
+msgstr "Add Node"
+
+msgid "添加节点（也可在画布空白处右键 / 双击）"
+msgstr "Add a node (or right-click / double-click empty canvas)"
+
+msgid "清空"
+msgstr "Clear"
+
+msgid "点击选中节点查看参数；悬停或点击预览中的掩码瓦片查看瓦片详情"
+msgstr "Click a node to inspect its parameters; hover or click a mask tile in the preview for tile details"
+
+msgid "状态栏"
+msgstr "Status bar"
+
+msgid "瓦片 %s"
+msgstr "Tile %s"
+
+msgid "瓦片尺寸"
+msgstr "Tile size"
+
+msgid "生态区"
+msgstr "Biome"
+
+msgid "生态区（6 种地形）"
+msgstr "Biome (6 terrains)"
+
+msgid "生成瓦片数"
+msgstr "Tiles generated"
+
+msgid "生成统计"
+msgstr "Generation stats"
+
+msgid "画布"
+msgstr "Canvas"
+
+msgid "画布坐标（世界坐标）"
+msgstr "Canvas coordinates (world space)"
+
+msgid "画布工具"
+msgstr "Canvas tools"
+
+msgid "画布缩放"
+msgstr "Canvas zoom"
+
+msgid "画布里没有「16 掩码图集输出」节点"
+msgstr "No 16-Mask Atlas Output node in the graph"
+
+msgid "画布里没有「地图输出」节点"
+msgstr "No Map Output node in the graph"
+
+msgid "界面语言"
+msgstr "Interface language"
+
+msgid "着色器编译失败：%s"
+msgstr "Shader compilation failed: %s"
+
+msgid "硬裁剪"
+msgstr "Hard clip"
+
+msgid "种子"
+msgstr "Seed"
+
+msgid "移动鼠标查看地图格点 / 掩码瓦片信息"
+msgstr "Move the pointer over the map cells or mask tiles for details"
+
+msgid "空白画布"
+msgstr "Blank canvas"
+
+msgid "第 %d 个节点数据无效"
+msgstr "Invalid data in node %d"
+
+msgid "第 %d 条连线数据无效"
+msgstr "Invalid data in link %d"
+
+msgid "等距双网格地形编辑器"
+msgstr "Isometric Dual-Grid Terrain Editor"
+
+msgid "类型"
+msgstr "Type"
+
+msgid "纹理尺度"
+msgstr "Texture scale"
+
+msgid "纹理尺度 %s · 凹凸 %s"
+msgstr "Texture scale %s · Bump %s"
+
+msgid "纹理尺度与凹凸强度"
+msgstr "Texture scale and bump strength"
+
+msgid "终点"
+msgstr "To"
+
+msgid "给图集输出连上「背景」和「前景」地形"
+msgstr "Connect Background and Foreground terrains to the atlas output"
+
+msgid "编辑"
+msgstr "Edit"
+
+msgid "缩小画布"
+msgstr "Zoom out canvas"
+
+msgid "缩小预览"
+msgstr "Zoom out preview"
+
+msgid "缺少 nodes 或 links 字段"
+msgstr "Missing nodes or links field"
+
+msgid "背景"
+msgstr "Background"
+
+msgid "背景 / 前景两种地形，按掩码生成地图"
+msgstr "Builds a map from Background / Foreground terrains using a mask"
+
+msgid "背景透明；使用已连接的过渡与质感。"
+msgstr "Transparent background; uses connected transition and texture."
+
+msgid "自动整理节点"
+msgstr "Auto arrange nodes"
+
+msgid "自动整理节点（输入 / 处理 / 输出三列）"
+msgstr "Auto arrange nodes (input / processing / output columns)"
+
+msgid "节点"
+msgstr "Node"
+
+msgid "节点 %d · 连线 %d"
+msgstr "Nodes %d · Links %d"
+
+msgid "节点 id 重复：%s"
+msgstr "Duplicate node id: %s"
+
+msgid "节点与视图"
+msgstr "Nodes and view"
+
+msgid "节点图 JSON"
+msgstr "Graph JSON"
+
+msgid "节点图画布"
+msgstr "Graph canvas"
+
+msgid "节点端口图例"
+msgstr "Port legend"
+
+msgid "草地"
+msgstr "Grass"
+
+msgid "覆盖率"
+msgstr "Coverage"
+
+msgid "请先给图集输出连上背景与前景地形"
+msgstr "Connect Background and Foreground terrains to the atlas output first"
+
+msgid "调整画布与右侧面板宽度"
+msgstr "Resize canvas and right panel"
+
+msgid "调整预览与面板高度"
+msgstr "Resize preview and panel"
+
+msgid "质感"
+msgstr "Texture"
+
+msgid "质感参数"
+msgstr "Texture parameters"
+
+msgid "起点"
+msgstr "From"
+
+msgid "载入"
+msgstr "Load"
+
+msgid "载入失败：%s"
+msgstr "Load failed: %s"
+
+msgid "载入失败：不是有效的节点图文件（%s）"
+msgstr "Load failed: not a valid graph file (%s)"
+
+msgid "载入节点图"
+msgstr "Load graph"
+
+msgid "输入"
+msgstr "Inputs"
+
+msgid "输出"
+msgstr "Outputs"
+
+msgid "边框"
+msgstr "Border"
+
+msgid "边界蜿蜒"
+msgstr "Edge wobble"
+
+msgid "过渡"
+msgstr "Transition"
+
+msgid "过渡参数"
+msgstr "Transition parameters"
+
+msgid "过渡带宽度"
+msgstr "Transition width"
+
+msgid "过渡带宽度、边界蜿蜒、高度混合……"
+msgstr "Transition width, edge wobble, height blending…"
+
+msgid "运算"
+msgstr "Operation"
+
+msgid "还没有「地形」节点"
+msgstr "No Terrain nodes yet"
+
+msgid "连线"
+msgstr "Link"
+
+msgid "连线 #%d"
+msgstr "Link #%d"
+
+msgid "适应视图"
+msgstr "Fit View"
+
+msgid "适应视图 (F)"
+msgstr "Fit view (F)"
+
+msgid "适配预览"
+msgstr "Fit preview"
+
+msgid "选择 / 框选"
+msgstr "Select / marquee"
+
+msgid "选择工具"
+msgstr "Select tool"
+
+msgid "选择界面语言"
+msgstr "Choose interface language"
+
+msgid "重做"
+msgstr "Redo"
+
+msgid "重做 (Ctrl+Shift+Z)"
+msgstr "Redo (Ctrl+Shift+Z)"
+
+msgid "随机种子"
+msgstr "Random seed"
+
+msgid "雪地"
+msgstr "Snow"
+
+msgid "面板"
+msgstr "Panel"
+
+msgid "面板布局"
+msgstr "Panel layout"
+
+msgid "项目概览"
+msgstr "Project overview"
+
+msgid "预览与输出面板"
+msgstr "Preview and output panel"
+
+msgid "预览缩放"
+msgstr "Preview zoom"
+
+msgid "预览视图"
+msgstr "Preview view"
+
+msgid "预设图案：参考图、对角带、十字带……"
+msgstr "Preset patterns: reference, diagonal band, cross band…"
+
+msgid "颜色"
+msgstr "Color"
+
+msgid "（%s）"
+msgstr " (%s)"
+
+msgid "（0 / 背景）"
+msgstr " (0 / background)"
+
+msgid "（1 / 前景）"
+msgstr " (1 / foreground)"
+
+msgid "（可选）"
+msgstr " (optional)"
+
+msgid "（未连接）"
+msgstr " (not connected)"
+
+msgid "；"
+msgstr "; "
