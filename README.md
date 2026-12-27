@@ -7,7 +7,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Tauri 2](https://img.shields.io/badge/Tauri-2.x-24C8DB?logo=tauri&logoColor=white)](https://tauri.app)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](#下载与运行)
-[![Version](https://img.shields.io/badge/Version-0.3.0-informational)](CHANGELOG.md)
 
 </div>
 
@@ -19,7 +18,7 @@
 
 ## 简体中文
 
-**TileCropper** 是一个基于 [Tauri v2](https://tauri.app) 的 Windows 桌面应用，用节点图的方式组合等距（2:1）双网格地表材质与 16 掩码，在 WebGL 中实时预览，并导出 4×4 掩码图集 PNG 或 16 张单图 ZIP。界面提供简体中文与 English 双语（`.po` 词条文件），导出像素与原始原型 `doc/terrain_tilecropper_v3.html` 逐字节一致。
+**TileCropper** 是一个基于 [Tauri v2](https://tauri.app) 的 Windows 桌面应用，用节点图的方式组合等距（2:1）双网格地表材质与 16 掩码，在 WebGL 中实时预览，并导出 4×4 掩码图集 PNG 或 16 张单图 ZIP。界面提供简体中文与 English 双语（`.po` 词条文件）。
 
 ### 功能特性
 
@@ -174,7 +173,6 @@ docs/screenshots/           README 截图
 
 - [Tauri](https://tauri.app) — 桌面外壳与官方插件（MIT / Apache-2.0）
 - [Tabler Icons](https://tabler.io/icons) — 界面线性图标（MIT）
-- 原始 v3 原型 `doc/terrain_tilecropper_v3.html` 的设计与着色器实现
 
 ### 开源协议
 
@@ -184,7 +182,7 @@ docs/screenshots/           README 截图
 
 ## English
 
-**TileCropper** is a Windows desktop application built with [Tauri v2](https://tauri.app). It combines isometric (2:1) dual-grid terrain materials and 16 masks in a node graph, previews the result in real time with WebGL, and exports a 4×4 mask atlas PNG or a ZIP of 16 single tiles. The interface ships in Simplified Chinese and English (`.po` catalogs), and exported pixels are byte-identical to the original prototype `doc/terrain_tilecropper_v3.html`.
+**TileCropper** is a Windows desktop application built with [Tauri v2](https://tauri.app). It combines isometric (2:1) dual-grid terrain materials and 16 masks in a node graph, previews the result in real time with WebGL, and exports a 4×4 mask atlas PNG or a ZIP of 16 single tiles. The interface ships in Simplified Chinese and English (`.po` catalogs).
 
 ### Features
 
@@ -339,7 +337,6 @@ docs/screenshots/           README screenshots
 
 - [Tauri](https://tauri.app) — desktop shell and official plugins (MIT / Apache-2.0)
 - [Tabler Icons](https://tabler.io/icons) — UI line icons (MIT)
-- The original v3 prototype `doc/terrain_tilecropper_v3.html` for its design and shader implementation
 
 ### License
 
